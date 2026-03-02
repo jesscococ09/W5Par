@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab4: Sign Up Form</title>
+  <link href="css/style.css" rel="stylesheet">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <h1>Sign Up Form</h1>
+
+  <fieldset>
+    <legend>Sign Up</legend>
+
+    <div class="form-row">
+      <div class="label">First Name:</div>
+      <input type="text">
+    </div>
+
+    <div class="form-row">
+      <div class="label">Last Name:</div>
+      <input type="text">
+    </div>
+
+    <div class="form-row">
+      <div class="label">Email:</div>
+      <input type="text">
+    </div>
+
+    <div class="form-row">
+      <div class="label">Phone Number:</div>
+      <input type="text">
+    </div>
+
+    <div class="form-row">
+      <div class="label">Zip Code:</div>
+      <input id="zipcode" type="text">
+      <span id="zip-error"></span>
+    </div>
+
+    <div class="form-row">
+      <div class="label">City:</div>
+      <span id="city-text"></span>
+    </div>
+
+    <div class="form-row">
+      <div class="label">Latitude:</div>
+      <span id="latitude-text"></span>
+    </div>
+
+    <div class="form-row">
+      <div class="label">Longitude:</div>
+      <span id="longitude-text"></span>
+    </div>
+    <div class="form-row">
+      <div class="label">State:</div>
+      <select id="state">
+        <option value="">Select a state</option>
+      </select>
+    </div>
+
+    <div class="form-row">
+      <div class="label">County:</div>
+      <select id="county"></select>
+    </div>
+
+    <div class="form-row">
+      <div class="label">Desired Username:</div>
+      <input id="user-id" type="text">
+      <span id="user-availability"></span>
+    </div>
+
+    <div class="form-row">
+      <div class="label">Password:</div>
+      <input id="password" type="password">
+      <span id="password-text"></span>
+    </div>
+
+    <div class="form-row">
+      <div class="label">Confirm Password:</div>
+      <input id="password-confirm" type="password">
+      <span id="password-not-match-text"></span>
+    </div>
+
+    <input id="submit-btn" type="submit" value="Sign up!">
+    <p id="password-warning"></p>
+
+  </fieldset>
+</body>
+
+</html>
